@@ -1,0 +1,16 @@
+Banking datasets often include customer age, account balance, transaction history, loan details, repayment records, credit score, and account activity.
+
+Common analysis areas:
+- Loan default prediction
+- Customer segmentation
+- Fraud detection
+- Credit risk assessment
+- Spending behavior analysis
+- Customer churn analysis
+
+Useful insights:
+- High-risk loan applicants
+- Fraud-prone transaction patterns
+- Credit score impact
+- Customer retention opportunities
+- Transaction behavior by age group

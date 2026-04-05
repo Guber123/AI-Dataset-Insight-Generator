@@ -1,0 +1,18 @@
+E-commerce datasets often contain customer demographics, browsing behavior, cart abandonment, transaction history, product categories, and purchase frequency.
+
+Common analysis areas:
+- Customer segmentation
+- Repeat purchase behavior
+- Cart abandonment trends
+- Product popularity
+- Seasonal sales trends
+- Regional buying patterns
+- Customer lifetime value
+- Churn risk
+
+Useful insights:
+- High-value customers
+- Most abandoned product categories
+- Region-wise sales performance
+- Category preferences by age group
+- Conversion rate trends
